@@ -4,9 +4,9 @@
 
 > 让 AI 看懂电路板，听懂你的指令，指引每一次焊接。
 
-**[▶ 在哔哩哔哩观看实物演示](https://b23.tv/Z5UEGq6)**　·　[板端源码](firmware/solder_pilot)　·　[部署与示例](docs/QuickStart.md)　·　[MiniCPM 接入实践](docs/MiniCPM.md)　·　[上位机](desktop)
+**[▶ 在哔哩哔哩观看实物演示](https://b23.tv/Z5UEGq6)**　·　[板端源码](firmware/solder_pilot)　·　[部署与示例](docs/QuickStart.md)　·　[MiniCPM 接入实践](docs/MiniCPM.md)　·　[下载 Windows x64 离线编辑版](https://raw.githubusercontent.com/zhangrenzhen188-sketch/SolderPilot/main/desktop/SolderPilotStudio-Windows-x64.zip) · [使用说明](desktop)
 
-> 本页介绍完整开发版。公开内容包括板端源码及示例，桌面端仅分发二进制，具体功能见下载说明。实时语音接口标识为 `minicpm-o5-realtime`。
+> 本页介绍完整开发版。公开内容包括板端源码及示例，桌面端仅分发二进制，本次桌面包支持离线编辑和手动导入，联机调试与投屏仅在开发版中提供。实时语音接口标识为 `minicpm-o5-realtime`。
 
 ## 一、产品简介
 
