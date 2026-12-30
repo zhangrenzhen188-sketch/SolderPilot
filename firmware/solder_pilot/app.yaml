@@ -1,0 +1,8 @@
+id: solder_pilot
+name: SolderPilot
+name[zh]: 焊点领航
+version: 0.1.0
+icon: icon.png
+author: PineaCAM Starter
+desc: Offline PCB component navigation prototype
+desc[zh]: PCB 元件离线视觉导航原型

@@ -1,0 +1,10 @@
+*
+!*/
+!*.md
+!.gitignore
+!/firmware/solder_pilot/*.py
+!/firmware/solder_pilot/app.yaml
+!/firmware/solder_pilot/icon.png
+!/examples/*.spcb
+!/desktop/*.zip
+!/firmware/*.zip
